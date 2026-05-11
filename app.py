@@ -10,7 +10,7 @@ st.set_page_config(page_title="HDB Resale Dashboard", layout="wide")
 
 st.title("Singapore HDB Resale Dashboard")
 
-DATA_PATH = "/Users/chuafamily/NTU DataScience & AI/streamlit-lesson/my-streamlit-app/resale_data.csv"
+DATA_PATH = "resale_data.csv"
 
 @st.cache_data
 def load_data(path):
